@@ -48,6 +48,7 @@ To satisfy your cravings for authentic Indian cuisine, consider exploring the -g
 
 **Ask for Recommendations:** Don't hesitate to ask the restaurant staff for recommendations based on your preferences.
 Try Specialties: Many Indian restaurants have signature dishes that showcase their expertise - give them a try!
+
 **Ambience and Hygiene:** Consider the ambience and hygiene of the restaurant to ensure a pleasant dining experience.
 
 Indian cuisine is a tapestry of flavours, colours, and aromas that reflect the country's rich cultural heritage. Exploring the cuisines of different states is like embarking on a gastronomic adventure, offering a glimpse into India's diverse traditions and tastes. So, whether you're a seasoned foodie or a curious explorer, the delectable Indian cuisines await your discovery.
